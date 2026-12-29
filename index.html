@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="gu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9ef">
+  <meta name="description" content="મેઘ મલ્હાર ઢોસા — સુરતની પાંચ બ્રાન્ચ, મેનુ, ભાવ અને સંપર્કની વિગતો. Serving Happiness By Healthy Quality Food.">
+  <title>મેઘ મલ્હાર ઢોસા | સુરત</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #272019;
+      --muted: #746b60;
+      --paper: #fff9ef;
+      --white: #fffdf9;
+      --orange: #e66b28;
+      --orange-dark: #b94c19;
+      --green: #2f7047;
+      --line: #eadfce;
+      --shadow: 0 18px 45px rgba(76, 48, 20, .10);
+      --gu: "Noto Sans Gujarati", sans-serif;
+      --en: "DM Sans", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--gu), var(--en), sans-serif; line-height: 1.7; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .wrap { width: min(1140px, calc(100% - 40px)); margin-inline: auto; }
+    .topline { padding: 8px 16px; color: #fff; background: var(--green); text-align: center; font-size: 13px; letter-spacing: .02em; }
+    header { position: sticky; z-index: 10; top: 0; background: rgba(255, 249, 239, .94); border-bottom: 1px solid rgba(234, 223, 206, .8); backdrop-filter: blur(14px); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 800; line-height: 1.25; }
+    .brand-mark { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: var(--orange); color: white; font: 800 19px var(--en); box-shadow: 0 5px 14px rgba(230, 107, 40, .25); }
+    .brand small { display: block; color: var(--muted); font: 600 10px var(--en); letter-spacing: .12em; text-transform: uppercase; margin-top: 3px; }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: #554b40; font-size: 14px; font-weight: 600; }
+    .nav-links a:hover { color: var(--orange-dark); }
+    .nav-cta, .button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 18px; border: 0; border-radius: 999px; color: #fff; background: var(--orange); font-weight: 700; transition: .2s ease; cursor: pointer; }
+    .nav-cta:hover, .button:hover { background: var(--orange-dark); transform: translateY(-2px); }
+    .button.secondary { border: 1px solid var(--line); color: var(--ink); background: var(--white); }
+    .button.secondary:hover { border-color: var(--orange); color: var(--orange-dark); }
+    .hero { position: relative; min-height: 570px; display: grid; align-items: center; overflow: hidden; background: #301b12; }
+    .hero::before { position: absolute; inset: 0; content: ""; background: linear-gradient(90deg, rgba(34, 20, 13, .91) 0%, rgba(34, 20, 13, .76) 44%, rgba(34, 20, 13, .12) 100%), url("https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=2000&q=85") center 48% / cover; }
+    .hero-content { position: relative; z-index: 1; width: min(650px, 100%); padding: 88px 0; color: #fff; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: #ffca86; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .eyebrow::before { width: 25px; height: 2px; content: ""; background: currentColor; }
+    h1 { margin: 17px 0 12px; font-size: clamp(40px, 6vw, 70px); line-height: 1.2; letter-spacing: -.04em; }
+    h1 span { display: block; color: #ffc17d; font-size: .54em; letter-spacing: .01em; }
+    .hero p { max-width: 520px; margin: 0 0 27px; color: rgba(255,255,255,.82); font-size: 17px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero .secondary { color: #fff; border-color: rgba(255,255,255,.45); background: rgba(255,255,255,.1); }
+    .hero .secondary:hover { background: rgba(255,255,255,.2); }
+    .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 34px; color: #ffe1bf; font-size: 13px; }
+    .hero-note span { width: 7px; height: 7px; border-radius: 50%; background: #80bd79; box-shadow: 0 0 0 5px rgba(128,189,121,.15); }
+    .benefits { position: relative; z-index: 2; margin-top: -35px; }
+    .benefit-grid { display: grid; grid-template-columns: repeat(4, 1fr); padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--white); box-shadow: var(--shadow); }
+    .benefit { display: flex; align-items: center; justify-content: center; gap: 11px; padding: 8px 12px; border-right: 1px solid var(--line); font-size: 14px; font-weight: 700; }
+    .benefit:last-child { border: 0; }
+    .benefit-icon { font-size: 22px; }
+    section { padding: 88px 0; }
+    .section-head { max-width: 690px; margin: 0 auto 38px; text-align: center; }
+    .kicker { color: var(--orange-dark); font: 700 12px var(--en); letter-spacing: .15em; text-transform: uppercase; }
+    h2 { margin: 8px 0 10px; font-size: clamp(30px, 4vw, 43px); line-height: 1.25; letter-spacing: -.03em; }
+    .section-head p { margin: 0; color: var(--muted); }
+    .menu-section { background: #fffdf9; }
+    .menu-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 0 0 30px; }
+    .tab { padding: 10px 17px; border: 1px solid var(--line); border-radius: 999px; color: #5d5146; background: transparent; font-size: 14px; font-weight: 700; cursor: pointer; }
+    .tab.active, .tab:hover { border-color: var(--orange); color: #fff; background: var(--orange); }
+    .menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .menu-card { display: flex; align-items: center; justify-content: space-between; gap: 15px; min-height: 86px; padding: 17px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); transition: .2s ease; }
+    .menu-card:hover { border-color: #e9b28f; transform: translateY(-2px); box-shadow: 0 9px 22px rgba(76, 48, 20, .07); }
+    .menu-card[hidden] { display: none; }
+    .menu-name { font-weight: 700; line-height: 1.5; }
+    .menu-name small { display: block; margin-top: 2px; color: var(--muted); font: 500 12px var(--en); }
+    .price { flex: 0 0 auto; color: var(--orange-dark); font: 800 17px var(--en); }
+    .menu-footnote { margin: 20px 0 0; color: var(--muted); text-align: center; font-size: 13px; }
+    .about-row { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 58px; }
+    .food-photo { min-height: 405px; position: relative; overflow: hidden; border-radius: 22px; background: #ddd url("https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=1000&q=80") center / cover; box-shadow: var(--shadow); }
+    .food-photo::after { position: absolute; inset: 55% 0 0; content: ""; background: linear-gradient(transparent, rgba(31,18,12,.62)); }
+    .photo-caption { position: absolute; z-index: 1; right: 22px; bottom: 20px; left: 22px; color: #fff; font-weight: 700; }
+    .about-copy .kicker { text-align: left; }
+    .about-copy p { color: var(--muted); }
+    .about-list { display: grid; grid-template-columns: 1fr 1fr; gap: 13px 18px; margin: 25px 0 0; padding: 0; list-style: none; }
+    .about-list li { display: flex; align-items: center; gap: 9px; font-size: 14px; font-weight: 600; }
+    .check { display: inline-grid; flex: 0 0 22px; width: 22px; height: 22px; place-items: center; border-radius: 50%; color: var(--green); background: #e8f2e7; font: 800 13px var(--en); }
+    .branches-section { background: #f6eee1; }
+    .branches-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .branch-card { padding: 23px; border: 1px solid #e9dcc8; border-radius: 16px; background: var(--white); }
+    .branch-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+    .branch-card h3 { margin: 0; font-size: 19px; line-height: 1.4; }
+    .branch-card h3 small { display: block; margin-top: 2px; color: var(--muted); font-size: 13px; font-weight: 500; }
+    .open-tag { flex: 0 0 auto; padding: 4px 9px; border-radius: 999px; color: var(--green); background: #eaf3e8; font: 700 11px var(--en); }
+    .branch-info { display: grid; gap: 8px; margin: 14px 0 17px; color: #645a4e; font-size: 13px; }
+    .branch-info div { display: flex; gap: 9px; }
+    .branch-info b { flex: 0 0 19px; }
+    .branch-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .small-button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; color: #4c4136; background: var(--white); font-size: 12px; font-weight: 700; }
+    .small-button:hover { border-color: var(--orange); color: var(--orange-dark); }
+    .branch-card.featured { border-color: #eab18c; }
+    .contact-panel { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px; padding: 35px 40px; border-radius: 20px; color: white; background: #2f7047; }
+    .contact-panel h2 { margin: 0 0 7px; font-size: clamp(25px, 3.5vw, 36px); }
+    .contact-panel p { margin: 0; color: rgba(255,255,255,.79); }
+    .contact-panel .button { color: var(--green); background: white; }
+    .social { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .social a { padding: 10px 15px; border: 1px solid var(--line); border-radius: 999px; background: var(--white); font-size: 13px; font-weight: 700; }
+    .social a:hover { border-color: var(--orange); }
+    footer { padding: 24px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .footer-row strong { color: var(--ink); }
+    .mobile-order { display: none; }
+    @media (max-width: 850px) {
+      .nav-links { gap: 15px; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .benefit-grid { grid-template-columns: 1fr 1fr; }
+      .benefit:nth-child(2) { border-right: 0; }
+      .benefit:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+      .menu-grid { grid-template-columns: 1fr 1fr; }
+      .about-row { gap: 34px; }
+      .food-photo { min-height: 360px; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 28px, 500px); }
+      .topline { font-size: 11px; }
+      .nav { min-height: 66px; }
+      .brand-mark { width: 39px; height: 39px; }
+      .brand { font-size: 14px; }
+      .nav-cta { padding: 10px 13px; font-size: 12px; }
+      .hero { min-height: 555px; }
+      .hero::before { background-image: linear-gradient(90deg, rgba(34,20,13,.89), rgba(34,20,13,.58)), url("https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=1200&q=80"); background-position: 60% center; }
+      .hero-content { padding: 68px 0 82px; }
+      .hero p { font-size: 15px; }
+      .benefits { margin-top: -27px; }
+      .benefit-grid { padding: 12px 8px; }
+      .benefit { justify-content: flex-start; gap: 7px; padding: 10px 6px; font-size: 11px; }
+      .benefit-icon { font-size: 18px; }
+      section { padding: 65px 0; }
+      .section-head { margin-bottom: 27px; }
+      .menu-tabs { gap: 7px; }
+      .tab { padding: 8px 12px; font-size: 12px; }
+      .menu-grid { grid-template-columns: 1fr; gap: 9px; }
+      .menu-card { min-height: 72px; padding: 13px 15px; }
+      .about-row { grid-template-columns: 1fr; gap: 28px; }
+      .food-photo { min-height: 290px; }
+      .about-list { gap: 12px 8px; }
+      .about-list li { font-size: 12px; }
+      .branches-grid { grid-template-columns: 1fr; }
+      .branch-card { padding: 19px; }
+      .contact-panel { grid-template-columns: 1fr; padding: 27px 23px; }
+      .contact-panel .button { justify-self: start; }
+      .footer-row { align-items: flex-start; flex-direction: column; }
+      .mobile-order { position: fixed; z-index: 9; right: 14px; bottom: 14px; left: 14px; display: flex; justify-content: center; box-shadow: 0 8px 24px rgba(31,18,12,.25); }
+      body { padding-bottom: 72px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline">શુદ્ધ શાકાહારી • પરિવાર સાથે સ્વાદિષ્ટ સાંજ માટે સુરતની મનપસંદ જગ્યા</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="મેઘ મલ્હાર ઢોસા હોમ">
+        <span class="brand-mark">મ</span>
+        <span>મેઘ મલ્હાર ઢોસા<small>Surat · Since your first bite</small></span>
+      </a>
+      <nav class="nav-links" aria-label="મુખ્ય નેવિગેશન">
+        <a href="#menu">મેનુ</a>
+        <a href="#about">અમારા વિશે</a>
+        <a href="#branches">બ્રાન્ચ અને સરનામું</a>
+        <a class="nav-cta" href="https://wa.me/c/919428395265" target="_blank" rel="noopener">WhatsApp મેનુ ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="eyebrow">સુરતનો ઢોસાનો સ્વાદ</div>
+          <h1 id="hero-title">દરેક બાઈટમાં<br>ખુશીનો સ્વાદ<span>Serving Happiness By Healthy Quality Food</span></h1>
+          <p>કરકરા ઢોસા, ચીઝી ફેવરિટ્સ અને પરિવાર સાથે માણવા જેવી સાંજ — હવે સુરતની પાંચ બ્રાન્ચમાં.</p>
+          <div class="hero-actions">
+            <a class="button" href="#menu">મેનુ અને ભાવ જુઓ ↓</a>
+            <a class="button secondary" href="#branches">નજીકની બ્રાન્ચ શોધો</a>
+          </div>
+          <div class="hero-note"><span></span> દરરોજ સાંજે ખૂલે છે · પસંદગીની બ્રાન્ચ પ્રમાણે સમય જુઓ</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap benefits" aria-label="અમારી ખાસિયતો">
+      <div class="benefit-grid">
+        <div class="benefit"><span class="benefit-icon">🌿</span><span>100% શુદ્ધ શાકાહારી</span></div>
+        <div class="benefit"><span class="benefit-icon">👨‍👩‍👧‍👦</span><span>ફેમિલી આઉટડોર સીટિંગ</span></div>
+        <div class="benefit"><span class="benefit-icon">🥞</span><span>અનલિમિટેડ કોમ્બો ₹150 થી</span></div>
+        <div class="benefit"><span class="benefit-icon">🅿️</span><span>ફ્રી પાર્કિંગ</span></div>
+      </div>
+    </div>
+
+    <section id="menu" class="menu-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">અમારું મેનુ</div>
+          <h2>તમારો મનપસંદ ઢોસો પસંદ કરો</h2>
+          <p>ક્લાસિક પેપર સાદાથી લઈને ચીઝી સ્પેશિયલ સુધી — સ્વાદનો દરેક મૂડ અહીં મળશે.</p>
+        </div>
+        <div class="menu-tabs" role="group" aria-label="મેનુ કેટેગરી પસંદ કરો">
+          <button class="tab active" type="button" data-filter="all" aria-pressed="true">બધા ઢોસા</button>
+          <button class="tab" type="button" data-filter="sada" aria-pressed="false">પેપર સાદા</button>
+          <button class="tab" type="button" data-filter="special" aria-pressed="false">ફેન્સી અને સ્પેશિયલ</button>
+        </div>
+        <div class="menu-grid" id="menu-items">
+          <article class="menu-card" data-category="sada"><div class="menu-name">પેપર સાદા<small>Paper Sada</small></div><div class="price">₹50</div></article>
+          <article class="menu-card" data-category="sada"><div class="menu-name">બેબી નાયલોન સાદા<small>Baby Nylon Sada</small></div><div class="price">₹80</div></article>
+          <article class="menu-card" data-category="sada"><div class="menu-name">શેઝવાન સાદા<small>Schezwan Sada</small></div><div class="price">₹90</div></article>
+          <article class="menu-card" data-category="sada"><div class="menu-name">બેબી ચીઝ સાદા<small>Baby Cheese Sada</small></div><div class="price">₹110</div></article>
+          <article class="menu-card" data-category="sada"><div class="menu-name">માયોનીઝ ઓનિયન સાદા<small>Mayonnaise Onion Sada</small></div><div class="price">₹110</div></article>
+          <article class="menu-card" data-category="sada"><div class="menu-name">ચીઝ શેઝવાન સાદા<small>Cheese Schezwan Sada</small></div><div class="price">₹120</div></article>
+          <article class="menu-card" data-category="sada"><div class="menu-name">ગાર્લિક ચીઝ સાદા<small>Garlic Cheese Sada</small></div><div class="price">₹130</div></article>
+          <article class="menu-card" data-category="special"><div class="menu-name">ચીઝ ટોમેટો ઢોસા<small>Cheese Tomato Dhosa</small></div><div class="price">₹180</div></article>
+          <article class="menu-card" data-category="special"><div class="menu-name">સ્પ્રિંગ રોલ ઢોસા<small>Spring Roll Dhosa</small></div><div class="price">₹180</div></article>
+          <article class="menu-card" data-category="special"><div class="menu-name">જીની રોલ ફેન્સી ઢોસા<small>ચીઝ અને સ્પેશિયલ સોસ સાથે રોલ કટિંગ · Jini Roll Fancy</small></div><div class="price">₹190</div></article>
+          <article class="menu-card" data-category="special"><div class="menu-name">ચીઝ સ્વીટ કોર્ન ઢોસા<small>Cheese Sweet Corn Dhosa</small></div><div class="price">₹210</div></article>
+          <article class="menu-card" data-category="special"><div class="menu-name">મેઘ મલ્હાર સ્પેશિયલ / ગોટાળા મૈસૂર<small>ચીઝ, પનીર, કાજુ અને સ્પેશિયલ ગ્રેવી</small></div><div class="price">₹220–240</div></article>
+          <article class="menu-card" data-category="special"><div class="menu-name">ચીઝ પનીર સુરમા મૈસૂર<small>Cheese Paneer Surma Mysore</small></div><div class="price">₹230</div></article>
+          <article class="menu-card" data-category="special"><div class="menu-name">પિઝા પેપર ઢોસો<small>Pizza Paper Dhosa</small></div><div class="price">₹250–310</div></article>
+        </div>
+        <p class="menu-footnote">મેનુ અને ભાવમાં ફેરફાર થઈ શકે છે. અનલિમિટેડ ઢોસા કોમ્બો ₹150 થી શરૂ થાય છે — વિગતો માટે બ્રાન્ચનો સંપર્ક કરો.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-row">
+        <div class="food-photo" role="img" aria-label="દક્ષિણ ભારતીય ઢોસાની તસવીર">
+          <div class="photo-caption">સારો ખોરાક. સરસ લોકો. યાદગાર સાંજ.</div>
+        </div>
+        <div class="about-copy">
+          <div class="kicker">મેઘ મલ્હાર વિશે</div>
+          <h2>સ્વાદ અને પરિવારની હૂંફ, એક જ ટેબલ પર.</h2>
+          <p>મેઘ મલ્હાર ઢોસામાં દરેક મુલાકાતને સ્વાદિષ્ટ અને આનંદભરી બનાવવા અમારો પ્રયાસ છે. શુદ્ધ શાકાહારી મેનુ, પરિવાર માટે આઉટડોર સીટિંગ અને સુરતમાં પાંચ અનુકૂળ લોકેશન.</p>
+          <ul class="about-list">
+            <li><span class="check">✓</span>100% શુદ્ધ શાકાહારી</li>
+            <li><span class="check">✓</span>ફેમિલી આઉટડોર સીટિંગ</li>
+            <li><span class="check">✓</span>અનલિમિટેડ કોમ્બો ₹150 થી</li>
+            <li><span class="check">✓</span>ફ્રી પાર્કિંગ</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="branches" class="branches-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">સુરતની પાંચ બ્રાન્ચ</div>
+          <h2>તમારી નજીકની બ્રાન્ચ પર આવો</h2>
+          <p>કૉલ કરો, Google Maps પર રસ્તો જુઓ અથવા WhatsApp પર સંપર્ક કરો.</p>
+        </div>
+        <div class="branches-grid" id="branch-list"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div>
+            <h2>તમારો મનપસંદ ઢોસો આજે જ ઓર્ડર કરો.</h2>
+            <p>WhatsApp કેટલોગ જુઓ અથવા તમારી નજીકની બ્રાન્ચને સીધો કૉલ કરો.</p>
+          </div>
+          <a class="button" href="https://wa.me/c/919428395265" target="_blank" rel="noopener">WhatsApp કેટલોગ ↗</a>
+        </div>
+        <div class="social" aria-label="સોશિયલ મીડિયા">
+          <a href="https://www.instagram.com/megh_malhar_dhosa/" target="_blank" rel="noopener">◎ Instagram @megh_malhar_dhosa</a>
+          <a href="https://www.facebook.com/search/top?q=Megh%20Malhar%20Dhosa%20Surat" target="_blank" rel="noopener">f Facebook પર શોધો</a>
+          <a href="https://wa.me/c/919428395265" target="_blank" rel="noopener">◉ WhatsApp કેટલોગ</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div><strong>મેઘ મલ્હાર ઢોસા</strong> · Serving Happiness By Healthy Quality Food</div>
+      <div>સુરત, ગુજરાત · Pure Veg</div>
+    </div>
+  </footer>
+  <a class="button mobile-order" href="https://wa.me/c/919428395265" target="_blank" rel="noopener">WhatsApp કેટલોગ ખોલો ↗</a>
+
+  <script>
+    const branches = [
+      {
+        name: "Vesu",
+        local: "વેસુ",
+        phone: "919428395265",
+        address: "નંદનવન-૨ ની સામે, સોહમ હાઇટ્સની બાજુમાં, રત્ન જ્યોતિ એપાર્ટમેન્ટ પાસે, VIP રોડ, વેસુ",
+        time: "સાંજે 5:00 થી 11:50"
+      },
+      {
+        name: "Adajan - Anandmahal",
+        local: "અડાજણ - આનંદમહલ",
+        phone: "919978856759",
+        address: "સબવે (Subway) ની નીચે, તક્ષશિલા એપાર્ટમેન્ટ, શ્રીરામ પેટ્રોલ પંપ સામે, આનંદમહલ રોડ, અડાજણ",
+        time: "સાંજે 5:00 થી 11:50"
+      },
+      {
+        name: "Adajan - Bhulkabhavan",
+        local: "અડાજણ - ભૂલકાભવન",
+        phone: "917874614429",
+        address: "અક્ષર જ્યોત કોમ્પ્લેક્સ, ભૂલકા ભવન સ્કૂલ પાસે, જલારામ હીરો સામે, અડાજણ ગામ",
+        time: "સાંજે 5:00 થી 11:50"
+      },
+      {
+        name: "Jahangirpura",
+        local: "જહાંગીરપુરા",
+        phone: "918000862961",
+        address: "૯૧, શ્રીધર સોસાયટી / સાગર ડેરીની બાજુમાં, પેટ્રોલ પંપ સામે, ઓલપાડ રોડ, જહાંગીરપુરા",
+        time: "સાંજે 5:00 થી 11:30"
+      },
+      {
+        name: "Parvat Patiya",
+        local: "પર્વત પાટિયા",
+        phone: "919512495265",
+        address: "કૃષિ ભવન, પહેલો માળ, બેંક ઓફ બરોડા ઉપર, આઈ માતા ચોક પાસે, પુણા-કુંભારિયા રોડ, પર્વત પાટિયા",
+        time: "સાંજે 4:30 થી 11:00"
+      }
+    ];
+
+    const branchList = document.querySelector("#branch-list");
+    branches.forEach((branch, index) => {
+      const card = document.createElement("article");
+      card.className = `branch-card${index === 0 ? " featured" : ""}`;
+      const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${branch.name}, ${branch.address}, Surat`)}`;
+      const phoneUrl = `tel:+${branch.phone}`;
+      const whatsappUrl = `https://wa.me/${branch.phone}?text=${encodeURIComponent(`નમસ્તે, ${branch.name} બ્રાન્ચ વિશે માહિતી આપશો?`)}`;
+      card.innerHTML = `
+        <div class="branch-top">
+          <h3>${branch.name}<small>${branch.local}</small></h3>
+          <span class="open-tag">SURAT</span>
+        </div>
+        <div class="branch-info">
+          <div><b>⌖</b><span>${branch.address}</span></div>
+          <div><b>◷</b><span>${branch.time}</span></div>
+          <div><b>☎</b><span>+${branch.phone.replace(/^91/, "91 ")}</span></div>
+        </div>
+        <div class="branch-actions">
+          <a class="small-button" href="${phoneUrl}">☎ કૉલ કરો</a>
+          <a class="small-button" href="${mapUrl}" target="_blank" rel="noopener">↗ Maps પર જુઓ</a>
+          <a class="small-button" href="${whatsappUrl}" target="_blank" rel="noopener">◉ WhatsApp</a>
+        </div>`;
+      branchList.append(card);
+    });
+
+    document.querySelectorAll(".tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const filter = tab.dataset.filter;
+        document.querySelectorAll(".tab").forEach((item) => {
+          const selected = item === tab;
+          item.classList.toggle("active", selected);
+          item.setAttribute("aria-pressed", String(selected));
+        });
+        document.querySelectorAll(".menu-card").forEach((card) => {
+          card.hidden = filter !== "all" && card.dataset.category !== filter;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
