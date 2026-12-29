@@ -10,10 +10,11 @@ https://jasaninayan0-bit.github.io/megh-malhar-dhosa/
 
 ## Included
 
+- Premium, responsive dark design with food photography and opt-in synthesized background music
 - Gujarati branch addresses, opening hours, and click-to-call links
-- Google Maps directions and WhatsApp contact links for each branch
+- Branch selector with matching call, Google Maps directions, and WhatsApp links
 - Menu categories and prices, with interactive filters
 - Restaurant details, facilities, and social links
 - Responsive layout for mobile and desktop
 
-The website is a static `index.html` page and requires no build step.
+The website is a static `index.html` page and requires no build step. Food photography and web fonts load from external providers.
